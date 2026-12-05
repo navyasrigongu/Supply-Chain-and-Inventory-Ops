@@ -1,4 +1,3 @@
-# Supply-Chain-and-Inventory-Ops
 # Supply Chain Intelligence | Inventory & Operations Analytics
 
 ### End-to-End Data Analytics Project Using Python, Power BI & DAX
